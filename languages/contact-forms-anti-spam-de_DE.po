@@ -1,0 +1,204 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: MASPIK\n"
+"Report-Msgid-Bugs-To: https://wpmaspik.com\n"
+"PO-Revision-Date: 2026-07-16 00:00+0000\n"
+"Language: de_DE\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+msgid "Leave this field empty"
+msgstr "Lassen Sie dieses Feld leer"
+
+msgid "Comment blocked"
+msgstr "Kommentar blockiert"
+
+msgid "This submission was blocked as spam."
+msgstr "Diese Übermittlung wurde als Spam blockiert."
+
+
+
+
+msgid "No thanks"
+msgstr "Nein, danke"
+
+msgid "Your InputGate is currently using IP-only protection"
+msgstr "Ihr InputGate nutzt derzeit nur IP-Schutz"
+
+msgid "Your InputGate is checking the sender’s IP only. Full Protection goes further, analyzing submitted content, user behavior, and multiple additional spam signals to catch significantly more spam."
+msgstr "Ihr InputGate prüft nur die IP-Adresse des Absenders. Der vollständige Schutz geht weiter und analysiert den übermittelten Inhalt, das Nutzerverhalten und viele weitere Spam-Signale, um deutlich mehr Spam zu erkennen."
+
+msgid "Enable Full Protection"
+msgstr "Vollständigen Schutz aktivieren"
+
+msgid "See settings"
+msgstr "Einstellungen ansehen"
+
+msgid "Maspik – Spam protection"
+msgstr "Maspik – Spamschutz"
+
+msgid "blocked in the last 30 days"
+msgstr "in den letzten 30 Tagen blockiert"
+
+msgid "blocked in total"
+msgstr "insgesamt blockiert"
+
+msgid "%s today"
+msgstr "%s heute"
+
+msgid "Caught most by"
+msgstr "Am häufigsten erkannt von"
+
+msgid "Most targeted form"
+msgstr "Am häufigsten angegriffenes Formular"
+
+msgid "Last blocked"
+msgstr "Zuletzt blockiert"
+
+msgid "%s ago"
+msgstr "vor %s"
+
+msgid "Nothing blocked in the last 30 days. Your forms are quiet."
+msgstr "In den letzten 30 Tagen wurde nichts blockiert. Deine Formulare sind ruhig."
+
+msgid "No protection layer is switched on yet."
+msgstr "Es ist noch keine Schutzebene aktiviert."
+
+msgid "Logging is off, so there is nothing to break down here. Blocking itself is unaffected."
+msgstr "Die Protokollierung ist aus, daher gibt es hier nichts aufzuschlüsseln. Das Blockieren ist davon nicht betroffen."
+
+msgid "Turn on logging"
+msgstr "Protokollierung einschalten"
+
+msgid "Open the log"
+msgstr "Protokoll öffnen"
+
+msgid "Set up protection"
+msgstr "Schutz einrichten"
+
+msgid "View log"
+msgstr "Protokoll ansehen"
+
+msgid "Blocked submissions per day over the last 30 days"
+msgstr "Blockierte Übermittlungen pro Tag in den letzten 30 Tagen"
+
+msgid "Unknown"
+msgstr "Unbekannt"
+
+msgid "Honeypot"
+msgstr "Honeypot"
+
+msgid "Verification Key"
+msgstr "Verifizierungsschlüssel"
+
+msgid "InputGate"
+msgstr "InputGate"
+
+msgid "Text rules"
+msgstr "Textregeln"
+
+msgid "Email rules"
+msgstr "E-Mail-Regeln"
+
+msgid "URL rules"
+msgstr "URL-Regeln"
+
+msgid "Country rules"
+msgstr "Länderregeln"
+
+msgid "IP blocklist"
+msgstr "IP-Sperrliste"
+
+msgid "IP reputation"
+msgstr "IP-Reputation"
+
+msgid "Phone format"
+msgstr "Telefonformat"
+
+msgid "Link limit"
+msgstr "Link-Limit"
+
+msgid "Language required"
+msgstr "Sprache erforderlich"
+
+msgid "Language forbidden"
+msgstr "Sprache verboten"
+
+msgid "Length limit"
+msgstr "Längenbegrenzung"
+
+msgid "Protection"
+msgstr "Schutz"
+
+msgid "Emoji"
+msgstr "Emojis"
+
+msgid "Advanced rule: gibberish"
+msgstr "Erweiterte Regel: Kauderwelsch"
+
+msgid "Advanced rule: only links"
+msgstr "Erweiterte Regel: nur Links"
+
+msgid "Advanced rule: hacking attempt"
+msgstr "Erweiterte Regel: Hacking-Versuch"
+
+msgid "%s protection layer active"
+msgid_plural "%s protection layers active"
+msgstr[0] "%s Schutzebene aktiv"
+msgstr[1] "%s Schutzebenen aktiv"
+
+msgid "For your information: Maspik is checking the sender’s IP address only, not the content of the submission. Full Protection analyses the content too and catches more spam — it is free."
+msgstr "Zur Information: Maspik prüft nur die IP-Adresse des Absenders, nicht den Inhalt der Übermittlung. Der vollständige Schutz analysiert auch den Inhalt und erkennt mehr Spam – und er ist kostenlos."
+
+msgid "InputGate is switched off. It is our cloud layer, and the one that catches the spam your own rules have not seen before. We recommend turning it on."
+msgstr "InputGate ist ausgeschaltet. Es ist unsere Cloud-Ebene und diejenige, die den Spam erkennt, den deine eigenen Regeln noch nicht kennen. Wir empfehlen, sie einzuschalten."
+
+msgid "Turn on InputGate"
+msgstr "InputGate einschalten"
+
+msgid "Learn more"
+msgstr "Mehr erfahren"
+
+msgid "Blocked by layer"
+msgstr "Blockiert nach Ebene"
+
+msgid "Most caught values"
+msgstr "Am häufigsten erkannte Werte"
+
+msgid "%s a day"
+msgstr "%s pro Tag"
+
+msgid "Please enter a valid email address."
+msgstr "Bitte geben Sie eine gültige E-Mail-Adresse ein."
+
+msgid "Please accept the Terms of Use to continue."
+msgstr "Bitte akzeptieren Sie die Nutzungsbedingungen, um fortzufahren."
+
+msgid "Could not reach wpmaspik.com. Please try again."
+msgstr "wpmaspik.com ist nicht erreichbar. Bitte versuchen Sie es erneut."
+
+msgid "[%s] Your free spam cloud checks ran out - spam can now get through"
+msgstr "[%s] Ihre kostenlosen Cloud-Spamprüfungen sind aufgebraucht – jetzt kann Spam durchkommen"
+
+msgid "Your site is open to more spam until the checks reset"
+msgstr "Ihre Website ist bis zum Zurücksetzen der Prüfungen mehr Spam ausgesetzt"
+
+msgid "%1$s has used all 100 free InputGate cloud checks of MASPIK Plus for this month. Until %2$s, InputGate does not check this site’s form submissions."
+msgstr "%1$s hat alle 100 kostenlosen InputGate-Cloud-Prüfungen von MASPIK Plus für diesen Monat verbraucht. Bis zum %2$s prüft InputGate die Formulareinsendungen dieser Website nicht."
+
+msgid "Your local MASPIK rules keep blocking the obvious spam - but the spam that only the cloud check catches now reaches your inbox."
+msgstr "Ihre lokalen MASPIK-Regeln blockieren weiterhin offensichtlichen Spam – aber der Spam, den nur die Cloud-Prüfung erkennt, landet jetzt in Ihrem Posteingang."
+
+msgid "This month InputGate already stopped %s spam submissions that your local rules missed."
+msgstr "Diesen Monat hat InputGate bereits %s Spam-Einsendungen gestoppt, die Ihre lokalen Regeln übersehen haben."
+
+msgid "Keep InputGate on all month with Pro"
+msgstr "InputGate mit Pro den ganzen Monat aktiv halten"
+
+msgid "You asked MASPIK on this site to tell you when the free checks run out. %s"
+msgstr "Sie haben MASPIK auf dieser Website gebeten, Sie zu benachrichtigen, wenn die kostenlosen Prüfungen aufgebraucht sind. %s"
+
+msgid "Turn these emails off"
+msgstr "Diese E-Mails abschalten"

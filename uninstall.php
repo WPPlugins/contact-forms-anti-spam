@@ -1,31 +1,30 @@
 <?php
-
 /**
- * Fired when the plugin is uninstalled.
- *
- * When populating this file, consider the following flow
- * of control:
- *
- * - This method should be static
- * - Check if the $_REQUEST content actually is the plugin name
- * - Run an admin referrer check to make sure it goes through authentication
- * - Verify the output of $_GET makes sense
- * - Repeat with other user roles. Best directly by using the links/query string parameters.
- * - Repeat things for multisite. Once for a single site in the network, once sitewide.
- *
- * This file may be updated more in future version of the Boilerplate; however, this is the
- * general skeleton and outline for how the file should work.
- *
- * For more information, see the following discussion:
- * https://github.com/tommcfarlin/WordPress-Plugin-Boilerplate/pull/123#issuecomment-28541913
- *
- * @link       https://www.wplauncher.com
- * @since      1.0.0
- *
- * @package    Settings_Page
+ * Uninstall handler. Data is only removed when the user explicitly opted in
+ * (Advanced → Danger zone → "Delete all data on uninstall"), matching v2 behavior.
  */
 
-// If uninstall not called from WordPress, then exit.
 if ( ! defined( 'WP_UNINSTALL_PLUGIN' ) ) {
-	exit;
+    exit;
 }
+
+if ( get_option( 'maspik_delete_data_on_uninstall' ) !== 'yes' ) {
+    return;
+}
+
+global $wpdb;
+$wpdb->query( "DROP TABLE IF EXISTS {$wpdb->prefix}maspik_spam_logs" );
+$wpdb->query( "DROP TABLE IF EXISTS {$wpdb->prefix}maspik_options" );
+
+foreach ( $wpdb->get_col( $wpdb->prepare(
+    "SELECT option_name FROM {$wpdb->options} WHERE option_name LIKE %s",
+    $wpdb->esc_like( 'maspik_' ) . '%'
+) ) as $option ) {
+    delete_option( $option );
+}
+// Two v2 leftovers that the maspik_ prefix above does not match. The user
+// asked for all data to go, and a row that survives an uninstall also makes a
+// later fresh install look like an upgrade from v2 to Upgrade::cameFromV2().
+delete_option( 'spamapi' );
+delete_option( 'spamcounter' );
+delete_option( 'shere_data' );

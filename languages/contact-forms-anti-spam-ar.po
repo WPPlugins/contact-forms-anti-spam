@@ -1,0 +1,208 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: MASPIK\n"
+"Report-Msgid-Bugs-To: https://wpmaspik.com\n"
+"PO-Revision-Date: 2026-07-16 00:00+0000\n"
+"Language: ar\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=6; plural=(n==0 ? 0 : n==1 ? 1 : n==2 ? 2 : n%100>=3 && n%100<=10 ? 3 : n%100>=11 ? 4 : 5);\n"
+
+msgid "Leave this field empty"
+msgstr "اترك هذا الحقل فارغًا"
+
+msgid "Comment blocked"
+msgstr "تم حظر التعليق"
+
+msgid "This submission was blocked as spam."
+msgstr "تم حظر هذا الإرسال باعتباره بريدًا عشوائيًا."
+
+
+
+
+msgid "No thanks"
+msgstr "لا، شكرًا"
+
+msgid "Your InputGate is currently using IP-only protection"
+msgstr "‏InputGate لديك يستخدم حاليًا حماية بعنوان IP فقط"
+
+msgid "Your InputGate is checking the sender’s IP only. Full Protection goes further, analyzing submitted content, user behavior, and multiple additional spam signals to catch significantly more spam."
+msgstr "يتحقق InputGate لديك من عنوان IP الخاص بالمُرسل فقط. أما الحماية الكاملة فتذهب أبعد من ذلك، إذ تحلل المحتوى المُرسَل وسلوك المستخدم وإشارات بريد مزعج إضافية عديدة لاكتشاف قدر أكبر بكثير من البريد المزعج."
+
+msgid "Enable Full Protection"
+msgstr "تفعيل الحماية الكاملة"
+
+msgid "See settings"
+msgstr "عرض الإعدادات"
+
+msgid "Maspik – Spam protection"
+msgstr "Maspik – الحماية من السبام"
+
+msgid "blocked in the last 30 days"
+msgstr "محظورة خلال آخر 30 يوماً"
+
+msgid "blocked in total"
+msgstr "محظورة إجمالاً"
+
+msgid "%s today"
+msgstr "%s اليوم"
+
+msgid "Caught most by"
+msgstr "اكتُشفت غالباً بواسطة"
+
+msgid "Most targeted form"
+msgstr "النموذج الأكثر استهدافاً"
+
+msgid "Last blocked"
+msgstr "آخر حظر"
+
+msgid "%s ago"
+msgstr "قبل %s"
+
+msgid "Nothing blocked in the last 30 days. Your forms are quiet."
+msgstr "لم يتم حظر أي شيء خلال آخر 30 يوماً. نماذجك هادئة."
+
+msgid "No protection layer is switched on yet."
+msgstr "لم يتم تفعيل أي طبقة حماية بعد."
+
+msgid "Logging is off, so there is nothing to break down here. Blocking itself is unaffected."
+msgstr "التسجيل معطّل، لذا لا يوجد ما يمكن تفصيله هنا. الحظر نفسه لا يتأثر."
+
+msgid "Turn on logging"
+msgstr "تفعيل التسجيل"
+
+msgid "Open the log"
+msgstr "فتح السجل"
+
+msgid "Set up protection"
+msgstr "إعداد الحماية"
+
+msgid "View log"
+msgstr "عرض السجل"
+
+msgid "Blocked submissions per day over the last 30 days"
+msgstr "الإرسالات المحظورة يومياً خلال آخر 30 يوماً"
+
+msgid "Unknown"
+msgstr "غير معروف"
+
+msgid "Honeypot"
+msgstr "المصيدة"
+
+msgid "Verification Key"
+msgstr "مفتاح التحقق"
+
+msgid "InputGate"
+msgstr "‏InputGate"
+
+msgid "Text rules"
+msgstr "قواعد النص"
+
+msgid "Email rules"
+msgstr "قواعد البريد"
+
+msgid "URL rules"
+msgstr "قواعد الروابط"
+
+msgid "Country rules"
+msgstr "قواعد الدول"
+
+msgid "IP blocklist"
+msgstr "قائمة حظر IP"
+
+msgid "IP reputation"
+msgstr "سمعة IP"
+
+msgid "Phone format"
+msgstr "تنسيق الهاتف"
+
+msgid "Link limit"
+msgstr "حد الروابط"
+
+msgid "Language required"
+msgstr "اللغة المطلوبة"
+
+msgid "Language forbidden"
+msgstr "اللغة الممنوعة"
+
+msgid "Length limit"
+msgstr "حد الطول"
+
+msgid "Protection"
+msgstr "الحماية"
+
+msgid "Emoji"
+msgstr "رموز تعبيرية"
+
+msgid "Advanced rule: gibberish"
+msgstr "قاعدة متقدمة: نص عشوائي"
+
+msgid "Advanced rule: only links"
+msgstr "قاعدة متقدمة: روابط فقط"
+
+msgid "Advanced rule: hacking attempt"
+msgstr "قاعدة متقدمة: محاولة اختراق"
+
+msgid "%s protection layer active"
+msgid_plural "%s protection layers active"
+msgstr[0] "لا توجد طبقات حماية مفعّلة"
+msgstr[1] "طبقة حماية واحدة مفعّلة"
+msgstr[2] "طبقتا حماية مفعّلتان"
+msgstr[3] "%s طبقات حماية مفعّلة"
+msgstr[4] "%s طبقة حماية مفعّلة"
+msgstr[5] "%s طبقة حماية مفعّلة"
+
+msgid "For your information: Maspik is checking the sender’s IP address only, not the content of the submission. Full Protection analyses the content too and catches more spam — it is free."
+msgstr "للعلم: يفحص Maspik عنوان IP الخاص بالمُرسِل فقط، وليس محتوى الإرسال. الحماية الكاملة تحلّل المحتوى أيضاً وتكتشف المزيد من السبام، وهي مجانية."
+
+msgid "InputGate is switched off. It is our cloud layer, and the one that catches the spam your own rules have not seen before. We recommend turning it on."
+msgstr "‏InputGate معطّل. إنها طبقتنا السحابية، وهي التي تكتشف السبام الذي لم تره قواعدك بعد. ننصح بتفعيلها."
+
+msgid "Turn on InputGate"
+msgstr "تفعيل InputGate"
+
+msgid "Learn more"
+msgstr "اعرف المزيد"
+
+msgid "Blocked by layer"
+msgstr "الحظر حسب الطبقة"
+
+msgid "Most caught values"
+msgstr "القيم الأكثر رصداً"
+
+msgid "%s a day"
+msgstr "%s يومياً"
+
+msgid "Please enter a valid email address."
+msgstr "يرجى إدخال بريد إلكتروني صالح."
+
+msgid "Please accept the Terms of Use to continue."
+msgstr "يرجى قبول شروط الاستخدام للمتابعة."
+
+msgid "Could not reach wpmaspik.com. Please try again."
+msgstr "تعذّر الوصول إلى wpmaspik.com. حاول مرة أخرى."
+
+msgid "[%s] Your free spam cloud checks ran out - spam can now get through"
+msgstr "[%s] نفدت فحوصات السبام السحابية المجانية، وقد يمرّ السبام الآن"
+
+msgid "Your site is open to more spam until the checks reset"
+msgstr "موقعك أكثر عرضة للسبام حتى تتجدد الفحوصات"
+
+msgid "%1$s has used all 100 free InputGate cloud checks of MASPIK Plus for this month. Until %2$s, InputGate does not check this site’s form submissions."
+msgstr "‏استخدم %1$s جميع فحوصات InputGate السحابية المجانية المئة في MASPIK Plus لهذا الشهر. حتى %2$s لن يفحص InputGate رسائل النماذج في هذا الموقع."
+
+msgid "Your local MASPIK rules keep blocking the obvious spam - but the spam that only the cloud check catches now reaches your inbox."
+msgstr "تواصل قواعد MASPIK المحلية حظر السبام الواضح، لكن السبام الذي لا يلتقطه إلا الفحص السحابي يصل الآن إلى بريدك."
+
+msgid "This month InputGate already stopped %s spam submissions that your local rules missed."
+msgstr "‏أوقف InputGate هذا الشهر بالفعل %s من رسائل السبام التي فاتت قواعدك المحلية."
+
+msgid "Keep InputGate on all month with Pro"
+msgstr "أبقِ InputGate مفعّلًا طوال الشهر مع Pro"
+
+msgid "You asked MASPIK on this site to tell you when the free checks run out. %s"
+msgstr "طلبت من MASPIK على هذا الموقع إبلاغك عند نفاد الفحوصات المجانية. %s"
+
+msgid "Turn these emails off"
+msgstr "إيقاف هذه الرسائل"
